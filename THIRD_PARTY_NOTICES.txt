@@ -1,0 +1,28 @@
+Maelia bundles the following third-party software inside
+MaeliaExtension/Resources/content.js:
+
+Mediabunny 1.66.5 — https://mediabunny.dev — Mozilla Public License 2.0
+(https://www.mozilla.org/MPL/2.0/). Used unmodified to rewrap media streams
+into MP4 / M4A files. Its source is available from the npm package "mediabunny".
+
+MaeliaExtension/Resources/page.js bundles:
+
+yt-dlp EJS 0.8.0 — https://github.com/yt-dlp/ejs — The Unlicense.
+meriyah 6.1.4 — https://github.com/meriyah/meriyah — ISC License.
+astring 1.9.0 — https://github.com/davidbonnet/astring — MIT License.
+Their full notices are kept at the top of the bundled library inside page.js.
+
+googlevideo 5.1.0 — https://github.com/LuanRT/googlevideo — MIT License,
+Copyright (c) 2024 LuanRT. Bundled in content.js; implements YouTube's streaming
+protocol, used for qualities above 1080p and for separate audio languages.
+@bufbuild/protobuf — https://github.com/bufbuild/protobuf-es — Apache License 2.0
+(with BSD-3-Clause parts). Bundled in content.js as a dependency of googlevideo.
+
+BgUtils (bgutils-js) 4.0.3 — https://github.com/LuanRT/BgUtils — MIT License,
+Copyright (c) 2024 LuanRT. Bundled in page.js; produces the proof-of-origin token
+YouTube requires for those streams.
+
+lamejs (@breezystack/lamejs) 1.2.7 — https://github.com/gideonstele/lamejs — GNU Lesser
+General Public License 3.0. A JavaScript port of the LAME MP3 encoder, bundled unmodified in
+content.js and used for the MP3 option of the audio download. Its source is available at the
+address above and can be replaced by rebuilding extension-src with another copy.
